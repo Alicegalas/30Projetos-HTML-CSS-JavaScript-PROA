@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content=" drone de movendo, em movimento">
+    <meta name="keywords" content="drone, movimento, movendo">
+    <meta name="author" content="Alice Ferreira Galas">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Drone Movimento Animação PTJ03</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  
+    <div id="banner">
+          <h1>Drone Animação</h1>
+        <div id="drone-box">
+            <img src="img/drone.png" alt=" drone simples cor branca" class="drone-pic">
+             <img src="img/drone-left.png" alt=" helice esquerda do drone simples cor branca" class="left-pic"> 
+             <img src="img/drone-right.png" alt=" helice direita do drone simples cor branca" class="right-pic">
+        </div>
+    </div>
+    <script>
+        $('#banner').mousemove(function(e){
+            var moveX = (e.pageX * -1/2)+300;
+            var moveY = (e.pageY * -1/2)+120;
+            $('#drone-box').css({
+                'transform' : 'translate3d('+moveX+'px,'+moveY+'px,0)'
+            })
+        });
+    
+    </script>
+</body>
+</html>

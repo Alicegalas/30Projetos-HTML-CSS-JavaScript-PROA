@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    background-image: url('https://i.postimg.cc/j5DQLLFN/09526546-8415-4832-9480-23f9d25bc6f1.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.navbar{
+    width: 88%;
+    margin: 0 auto;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 140px;
+    cursor: pointer;
+}
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 15px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: rgb(255, 75, 105);
+}
+.navbar a:hover{
+    color: rgb(5, 5, 160);
+  text-shadow:
+        0 0 5px #00f,
+        0 0 5px #ff00ff,
+        0 0 10px #ff00ff,
+        0 0 20px #ff00ff;
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 30%;
+}
+.left-col{
+    margin-left: 6%;
+}
+.left-col h1{
+    font-size: 90px;
+    color: #ffffff;
+    line-height: 110px;
+    float: left;
+}
+.right-col{
+    float: right;
+    margin-right: 6%;
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+}
+.right-col p{
+    font-size: 18px;
+    color:  rgb(255, 75, 105);
+     font-weight: 400;
+     margin-right: 15px;
+     position: relative ;
+
+}
+#icon{
+    width: 80px;
+    cursor: pointer;
+}
+

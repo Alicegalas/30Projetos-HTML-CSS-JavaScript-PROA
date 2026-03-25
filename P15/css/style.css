@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #dde1e7;
+}
+
+.container{
+    background: #dde1e7;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: -3px -3px 7px #ffffff73,
+                3px 3px 5px rgba(94, 104, 121, 0.228);
+}
+
+.pagination{
+    display: flex;
+    list-style: none;
+}
+
+.pagination li{
+    margin: 0 5px;
+    border-radius: 5px;
+    box-shadow: -3px -3px 7px #ffffff73,
+                3px 3px 5px rgba(94, 104, 121, 0.228);
+}
+
+.pagination li a{
+    font-size: 18px;
+    text-decoration: none;
+    color: #4d3252;
+    height: 45px;
+    width: 45px;
+    display: block;
+    text-align: center;
+    line-height: 45px;
+}
+
+.pagination li.active{
+    box-shadow: inset -3px -3px 7px #ffffff73,
+                inset 3px 3px 5px rgba(94, 104, 121, 0.228);
+}
+
+.pagination li.active a{
+    color: #6f6cde;
+}
+
+.pagination li:first-child a{
+    width: 120px;
+}
+
+.pagination li:last-child a{
+    width: 100px;
+}
+
+.pagination li:first-child {
+    margin-right: 15px;
+}
+
+.pagination li:last-child {
+    margin-left: 15px;
+}

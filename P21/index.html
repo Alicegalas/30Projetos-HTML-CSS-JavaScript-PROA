@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="author" content="Alice Ferreira Galas">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Celular PJT21</title>
+</head>
+<body>
+    <div class="main">
+        <nav>
+            <div class="logo">
+                <img src="img/logo.png" alt="">
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                      <li><a href="#">Phone</a></li>
+                        <li><a href="#">Acessórios</a></li>
+                          <li><a href="#">Carrinho</a></li>
+                </ul>
+            </div>
+        </nav>
+<div class="information">
+    <div class="overlay"></div>
+    <img src="img/mobile.png" alt="" class="mobile">
+    <div id="circle">
+        <div class="feature um">
+            <img src="img/camera.png" alt="">
+            <div>
+                <h1>Câmera</h1>
+                <p>48 MP (f/1.6), Wide 12 MP (f/2.2)</p>
+            </div>
+        </div>
+        <div class="feature dois">
+            <img src="img/processor.png" alt="">
+            <div>
+                <h2>Processador</h2>
+                <p> Apple A18</p>
+            </div>
+        </div>
+        <div class="feature tres">
+            <img src="img/display.png" alt="">
+            <div>
+                <h2>Tela</h2>
+                <p>XDR OLED de 6,1 polegadas</p>
+            </div>
+        </div>
+        <div class="feature quatro">
+            <img src="img/battery.png" alt="">
+            <div>
+                <h2>Bateria</h2>
+                <p>iPhone 16 (3.561 mAh), 33horas duração</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="controls">
+    <img src="img/arrow.png" alt="" id="upBtn">
+    <h3>Características</h3>
+    <img src="img/arrow.png" alt="" id="downBtn">
+</div>
+    </div>
+
+
+   <script>
+    var circle = document.getElementById("circle");
+    var upBtn = document.getElementById("upBtn");
+    var downBtn = document.getElementById("downBtn");
+
+    var rotateValue = 0;
+
+    upBtn.onclick = function() {
+        rotateValue -= 90;
+        circle.style.transform = "rotate(" + rotateValue + "deg)";
+    }
+
+    downBtn.onclick = function() {
+        rotateValue += 90;
+        circle.style.transform = "rotate(" + rotateValue + "deg)";
+    }
+</script>
+</body>
+</html>

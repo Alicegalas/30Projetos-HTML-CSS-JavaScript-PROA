@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Robo 3D, animação acena e corre">
+    <meta name="keywords" content="corre, acena, animação, robo, 3D">
+    <meta name="author" content="Alice Ferreira Galas">
+    <title>Robo 3D PJT04</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <div class="demo">
+
+  <model-viewer id="model"
+    src="https://modelviewer.dev/shared-assets/models/RobotExpressive.glb"
+    alt="Robô 3D"
+    environment-image="https://modelviewer.dev/shared-assets/environments/spruit_sunrise_1k_HDR.hdr"
+    skybox-image="https://modelviewer.dev/shared-assets/environments/spruit_sunrise_1k_HDR.hdr"
+    animation-name="Running"
+    autoplay
+    auto-rotate
+    ar
+    camera-controls>
+  </model-viewer>
+
+  <div class="btn-container">
+      <button type="button" onclick="stop()">PARAR</button>
+      <button type="button" onclick="run()">CORRER</button>
+      <button type="button" onclick="wave()">ACENAR</button>
+  </div>
+</div>
+
+<!-- Carregando o model-viewer ANTES do script que o usa -->
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+
+<script>
+    // Aguarda o model-viewer estar pronto antes de manipulá-lo
+    window.addEventListener('load', function () {
+        var modelViewer = document.getElementById('model');
+
+        window.stop = function () {
+            modelViewer.animationName = 'Idle';
+        };
+        window.run = function () {
+            modelViewer.animationName = 'Running';
+        };
+        window.wave = function () {
+            modelViewer.animationName = 'Wave';
+        };
+    });
+</script>
+</body>
+</html>

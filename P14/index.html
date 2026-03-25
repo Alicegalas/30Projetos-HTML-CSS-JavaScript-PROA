@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content=" botão de animação locker">
+    <meta name="keywords" content=" locker, botão, animação">
+    <meta name="author" content="Alice Ferreira Galas">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Botão locker PJT14</title>
+</head>
+<body>
+    <div class="toggle-btn">
+        <div class="icon">
+            <i class="fa-solid fa-lock-open"></i>
+        </div>
+    </div> 
+   <script>
+const toggleBtn = document.querySelector(".toggle-btn"),
+      lockIcon = document.querySelector(".icon i");
+
+toggleBtn.addEventListener("click", () => {
+    toggleBtn.classList.toggle("active");
+
+    if (toggleBtn.classList.contains("active")) {
+        lockIcon.classList.remove("fa-lock-open");
+        lockIcon.classList.add("fa-lock");
+    } else {
+        lockIcon.classList.remove("fa-lock");
+        lockIcon.classList.add("fa-lock-open");
+    }
+});
+</script>
+</body>
+</html>

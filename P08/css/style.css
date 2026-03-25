@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(250, 71, 101);
+}
+
+.box{
+    max-width: 400px;
+    width: 100%;
+}
+
+#check{
+    display: none;
+}
+
+.search-box{
+    position: relative;
+    height: 50px;
+    width: 50px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+#check:checked ~ .search-box{
+    width: 380px;
+}
+
+.search-box input{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border-radius: 25px;
+    background: #ffffff;
+    outline: none;
+    border: none;
+    padding: 0 50px 0 20px;
+    font-size: 18px;
+}
+.search-box .icon{
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 50px;
+    height: 100%;
+    background: #ffffff;
+    border-radius: 0 25px 25px 0;
+    text-align: center;
+    line-height: 50px;
+    color: rgb(250, 71, 101);
+    font-size: 20px;
+    cursor: pointer;
+}
+#check:checked ~ .search-box .icon{
+    background: rgb(250, 71, 101);
+    color: #ffffff;
+    width: 60px;
+    border-radius: 0 25px 25px 0;
+}

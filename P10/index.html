@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content=" Fazer um Botão 3D">
+    <meta name="keywords" content="Botão, 3D">
+    <meta name="author" content="Alice Ferreira Galas">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <title>Button 3D</title>
+</head>
+<body>
+     <div class="center">
+        <div class="icons first">
+            <li><a href="#"><span  class="fa-brands fa-facebook-f"></span></a></li>
+             <li><a href="#"><span class="fa-brands fa-twitter"></span></a></li>
+              <li><a href="#"><span  class="fa-brands fa-instagram"></span></a></li>
+               <li><a href="#"><span  class="fa-brands fa-linkedin"></span></a></li>
+                <li><a href="#"><span  class="fa-brands fa-github"></span></a></li>
+        </div>
+     </div>
+      <div class="center">
+        <div class="icons second">
+            <li><a href="#"><span  class="fa-brands fa-facebook-f"></span></a></li>
+             <li><a href="#"><span class="fa-brands fa-twitter"></span></a></li>
+              <li><a href="#"><span  class="fa-brands fa-instagram"></span></a></li>
+               <li><a href="#"><span  class="fa-brands fa-linkedin"></span></a></li>
+                <li><a href="#"><span  class="fa-brands fa-github"></span></a></li>
+        </div>
+     </div>
+
+     <script>
+        $('.first li').click(function(){
+$(this).toggleClass("shadow-1");
+$(this).toggleClass("fill-color");
+
+        });
+         $('.second li').click(function(){
+            $(this).toggleClass("shadow-2");
+            $(this).toggleClass("fill-color");
+        });
+     </script>
+</body>
+</html>

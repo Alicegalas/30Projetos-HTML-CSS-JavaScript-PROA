@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="musica de website">
+    <meta name="keywords" content="musica, website">
+    <meta name="author" content="Alice Ferreira Galas">
+    <link rel="stylesheet" href="css/style.css">
+    <title>LandingPageMusic</title>
+</head>
+<body>
+   <div class="container">
+    <div class="navbar">
+        <img src="img/logo.png" alt="logo" class="logo">
+
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">SOBRE</a></li>
+            <li><a href="#">ESPECIFICAÇÕES</a></li>
+            <li><a href="#">PRODUTOS</a></li>
+            <li><a href="#">CONECTAR</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <div class="left-col">
+            <h1>Ouça Sua Música<br>Favorita Agora</h1>
+        </div>
+
+        <div class="right-col">
+            <p>Clique Aqui Para Ouvir</p>
+            <img src="img/play.png" alt="play" id="icon">
+        </div>
+    </div>
+</div>
+
+<audio id="mysong" src="img/song.mp3"></audio>
+
+
+<script>
+var mySong = document.getElementById("mysong");
+var icon = document.getElementById("icon");
+
+icon.addEventListener("click", function() {
+
+    if(mySong.paused){
+        mySong.play();
+        icon.src = "img/pause.png";
+    } else {
+        mySong.pause();
+        icon.src = "img/play.png";
+    }
+
+});
+</script>
+      
+  
+</body>
+</html>
