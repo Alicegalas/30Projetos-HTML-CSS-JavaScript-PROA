@@ -92,36 +92,35 @@ li a:hover {
 
 
 @media (max-width: 600px) {
-
-  
-    body {
-      padding: 15px;
-      align-items: flex-start;
-    }
-
-    .container {
-      padding: 80px 10px 20px;
-    }
-
-    h1 {
-      font-size: 28px;
-      margin-bottom: 25px;
-    }
-
-    ul {
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    li a {
-      padding: 16px;
-      font-size: 15px;
-    }
-
-    .buttons {
-      position: static;
-      width: 100%;
-      margin-bottom: 20px;
-      text-align: center;
-    }
+  body {
+    display: block;
+    padding: 15px;
   }
+
+  .container {
+    width: 100%;
+    padding: 80px 0 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  li a {
+    padding: 18px;
+    font-size: 15px;
+  }
+
+  .buttons {
+    position: static;
+    width: 100%;
+    text-align: center;
+   margin-top: 20px;
+  }
+}
